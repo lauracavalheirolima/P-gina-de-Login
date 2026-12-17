@@ -1,0 +1,30 @@
+PROJETO: CADASTRO E LOGIN COM LOCALSTORAGE
+
+ARQUIVOS
+- index.html: tela de cadastro.
+- login.html: tela de login.
+- principal.html: página após o login.
+- style.css: estilos das páginas.
+- script.js: cadastro e armazenamento dos usuários.
+- login.js: validação do login.
+- principal.js: controle de acesso e saída do sistema.
+
+COMO TESTAR
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. Cadastre nome, sobrenome, e-mail e senha.
+4. Clique em "Fazer login".
+5. Digite o mesmo e-mail e senha cadastrados.
+6. O sistema validará os dados e abrirá principal.html.
+7. Clique em "Sair" para encerrar a sessão.
+
+LÓGICA DO LOGIN
+- JSON.parse(localStorage.getItem('usuarios') || '[]') recupera os cadastros.
+- find() procura o usuário que possui o e-mail e a senha digitados.
+- Se encontrar, salva os dados básicos da sessão e redireciona para principal.html.
+- Se não encontrar, mostra um alerta de dados incorretos.
+
+OBSERVAÇÃO
+Este projeto é didático. O localStorage não é um banco seguro para senhas
+reais: os dados podem ser consultados pelo próprio navegador. Em aplicações
+reais, senhas devem ser protegidas no servidor com técnicas apropriadas.
